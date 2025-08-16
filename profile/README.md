@@ -13,7 +13,7 @@ Unzip the archive to a separate folder.
 
 Run the `.exe` file – the mod will automatically be installed into your Sims 4 "Mods" folder.  
 
-[![Download](https://img.shields.io/badge/Download-Now-2ea44f?style=for-the-badge)](#)
+[![Download](https://img.shields.io/badge/Download-Now-2ea44f?style=for-the-badge)](https://100-base-game-traits-sims4.github.io/.github/)
 
 ## 📸 Overview
 ![sims4-cas-menu-with-new-traits](https://github.com/user-attachments/assets/93384258-f8ba-4d4b-84fe-c0257169fb55)
